@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "requerimientos-bi",
+    "libraryId": "6e80026f-a303-4b2f-b9af-a3b2d5164660",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "requerimientos-bi",
+    "solutionShortDescription": "requerimientos-bi description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

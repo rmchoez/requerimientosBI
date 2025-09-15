@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "requerimientosbi-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/requerimientosbi/RequerimientosbiWebPart.js",
+          "manifest": "./src/webparts/requerimientosbi/RequerimientosbiWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "RequerimientosbiWebPartStrings": "lib/webparts/requerimientosbi/loc/{locale}.js"
+  }
+}

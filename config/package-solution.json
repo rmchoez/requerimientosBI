@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "requerimientos-bi-client-side-solution",
+    "id": "6e80026f-a303-4b2f-b9af-a3b2d5164660",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "requerimientos-bi description"
+      },
+      "longDescription": {
+        "default": "requerimientos-bi description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "requerimientos-bi Feature",
+        "description": "The feature that activates elements of the requerimientos-bi solution.",
+        "id": "76b3c34c-68ce-4874-8e20-2c0e38d7b2dc",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/requerimientos-bi.sppkg"
+  }
+}
