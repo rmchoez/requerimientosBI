@@ -87,6 +87,11 @@ export default class RequerimientosbiWebPart extends BaseClientSideWebPart<IRequ
       this.domElement.style.setProperty('--link', semanticColors.link || null);
       this.domElement.style.setProperty('--linkHovered', semanticColors.linkHovered || null);
     }
+
+    // Custom color theme
+    this.domElement.style.setProperty('--primaryColor', '#152342');
+    this.domElement.style.setProperty('--secondaryColor', '#002f87');
+    this.domElement.style.setProperty('--accentColor', '#4381fb');
   }
 
   protected onDispose(): void {

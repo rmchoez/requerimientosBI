@@ -34,13 +34,13 @@ export default function FieldSelector({ context, value, onChange }: Props) {
       <Text variant="large">Campos del catálogo</Text>
       <SearchBox placeholder="Buscar por nombre…" value={search} onChange={(_, v) => setSearch(v || '')} />
       {loading ? <Text>Cargando…</Text> : (
-        <div style={{ maxHeight: 260, overflow: 'auto', border: '1px solid #eee', padding: 8 }}>
+        <div style={{ maxHeight: 260, overflow: 'auto', border: '1px solid #d0d7e3', padding: 8 }}>
           {items.map(it => {
             const name = it.Nombre || it.Title;
             return (
-              <div key={it.ID} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '4px 0', borderBottom: '1px dashed #f2f2f2' }}>
+              <div key={it.ID} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '4px 0', borderBottom: '1px dashed #e8ebf0' }}>
                 <Checkbox label={`${name} ${it.TipoDato ? `(${it.TipoDato})` : ''}`} checked={value.includes(it.ID)} onChange={() => toggle(it.ID)} />
-                {it.Descripcion && <span style={{ color: '#666', fontSize: 12 }}>{it.Descripcion}</span>}
+                {it.Descripcion && <span style={{ color: '#152342', fontSize: 12, opacity: 0.7 }}>{it.Descripcion}</span>}
               </div>
             );
           })}

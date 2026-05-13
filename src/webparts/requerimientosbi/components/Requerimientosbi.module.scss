@@ -3,7 +3,7 @@
 .requerimientosbi {
   overflow: hidden;
   padding: 1em;
-  color: "[theme:bodyText, default: #323130]";
+  color: "[theme:bodyText, default: #152342]";
   color: var(--bodyText);
   &.teams {
     font-family: $ms-font-family-fallbacks;
@@ -22,13 +22,53 @@
 .links {
   a {
     text-decoration: none;
-    color: "[theme:link, default:#03787c]";
-    color: var(--link); // note: CSS Custom Properties support is limited to modern browsers only
+    color: "[theme:link, default:#4381fb]";
+    color: var(--link);
 
     &:hover {
       text-decoration: underline;
-      color: "[theme:linkHovered, default: #014446]";
-      color: var(--linkHovered); // note: CSS Custom Properties support is limited to modern browsers only
+      color: "[theme:linkHovered, default: #002f87]";
+      color: var(--linkHovered);
+    }
+  }
+}
+
+// Estilos responsivos
+@media (max-width: 768px) {
+  .requerimientosbi {
+    padding: 0.5em;
+  }
+}
+
+// Asegurar que el DetailsList sea responsivo
+:global {
+  .ms-DetailsList {
+    overflow-x: auto;
+
+    @media (max-width: 768px) {
+      font-size: 12px;
+
+      .ms-DetailsRow-cell {
+        padding: 4px 8px;
+      }
+    }
+  }
+
+  // Estilos para el header
+  .app-header {
+    @media (max-width: 640px) {
+      padding: 12px 16px !important;
+
+      h1 {
+        font-size: 16px !important;
+      }
+    }
+  }
+
+  // Estilos para el área de contenido
+  .content-area {
+    @media (max-width: 640px) {
+      padding: 16px !important;
     }
   }
 }

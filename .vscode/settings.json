@@ -10,5 +10,12 @@
     "**/lib-amd": true,
     "src/**/*.scss.ts": true
   },
-  "typescript.tsdk": ".\\node_modules\\typescript\\lib"
+  "typescript.tsdk": ".\\node_modules\\typescript\\lib",
+  "claudeCode.allowDangerouslySkipPermissions": true,
+  "claudeCode.useTerminal": true,
+  "liveServer.settings.multiRootWorkspaceName": "RequerimientosBI",
+  "claudeCode.environmentVariables": [],
+  "claudeCode.initialPermissionMode": "plan",
+  "editor.defaultFoldingRangeProvider": "ms-vscode.live-server",
+  "terminal.integrated.cursorStyle": "line"
 }

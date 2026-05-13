@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { useEffect, useMemo, useState } from 'react';
-import { DetailsList, IColumn, Link, PrimaryButton, Stack, Text } from '@fluentui/react';
+import { DetailsList, IColumn, Link, PrimaryButton, Text } from '@fluentui/react';
 import { BiService } from './services/biService';
 import type { RequestItem } from './types';
 import RequestDetailsModal from './RequestDetailsModal';
@@ -35,14 +35,67 @@ export default function RequestsView({ context, onNew }: Props) {
   ];
 
   return (
-    <Stack tokens={{ childrenGap: 12 }}>
-      <Stack horizontal horizontalAlign="space-between">
-        <Text variant="xLarge">Solicitudes</Text>
-        <PrimaryButton text="Nuevo" iconProps={{ iconName: 'Add' }} onClick={onNew} />
-      </Stack>
+    <div style={{
+      display: 'flex',
+      flexDirection: 'column',
+      height: '100%',
+      gap: 16
+    }}>
+      {/* Header de la sección */}
+      <div style={{
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        flexWrap: 'wrap',
+        gap: 12
+      }}>
+        <Text variant="xLarge" style={{ fontWeight: 600, color: '#152342' }}>
+          Solicitudes
+        </Text>
+        <PrimaryButton
+          text="Nuevo Requerimiento"
+          iconProps={{ iconName: 'Add' }}
+          onClick={onNew}
+          styles={{
+            root: {
+              backgroundColor: '#152342',
+              borderColor: '#152342',
+              minWidth: 160,
+            },
+            rootHovered: {
+              backgroundColor: '#002f87',
+              borderColor: '#002f87',
+            },
+            rootPressed: {
+              backgroundColor: '#001f5c',
+              borderColor: '#001f5c',
+            }
+          }}
+        />
+      </div>
 
-      <DetailsList items={items} columns={columns} setKey="reqs" />
-      {loading && <Text>Cargando…</Text>}
+      {/* Tabla con scroll */}
+      <div style={{
+        flex: 1,
+        overflow: 'auto',
+        border: '1px solid #e1dfdd',
+        borderRadius: 4,
+        backgroundColor: '#ffffff'
+      }}>
+        {loading ? (
+          <div style={{ padding: 24, textAlign: 'center' }}>
+            <Text>Cargando…</Text>
+          </div>
+        ) : (
+          <DetailsList
+            items={items}
+            columns={columns}
+            setKey="reqs"
+            layoutMode={1} // FixedColumns
+            isHeaderVisible={true}
+          />
+        )}
+      </div>
 
       {selected && (
         <RequestDetailsModal
@@ -51,6 +104,6 @@ export default function RequestsView({ context, onNew }: Props) {
           onDismiss={() => setSelected(null)}
         />
       )}
-    </Stack>
+    </div>
   );
 }
